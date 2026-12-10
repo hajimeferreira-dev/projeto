@@ -1,0 +1,151 @@
+section{
+    height: 35vh;
+}
+
+.intro{
+    padding-top: 2vh;
+    padding-left: 3%;
+    font-family: sans-serif;
+}
+
+.conjunto{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 70%;
+    gap: 2%;
+   
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    background-color: var(--cor-3);
+    height: 70%;
+    width: 30%;
+    border-radius: 5%;
+}
+
+.superior{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70%;
+}
+
+img{
+    height: 85%;
+    border-radius: 5%;
+}
+
+.inferior{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: 30%;
+}
+
+.nome{
+    font-family: sans-serif;
+    justify-content: center;
+    text-align: center;
+    color: var(--preto);
+    font-size: 95%;
+}
+
+@media(min-width: 480px) and (max-width: 990px)
+{
+    .card{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        background-color: var(--cor-3);
+        height: 80%;
+        width: 30%;
+        border-radius: 5%;
+    }
+
+    img{
+        height: 100%;
+        width: 100%;
+        border-radius: 5%;
+    }
+
+    .inferior{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        height: 30%;
+    }
+
+}
+
+@media(min-width: 991px)
+{
+    section{
+        min-height: 50%;
+        gap: 15%;
+        margin: 1% 0;
+    }
+
+    .intro{
+        padding-top: 2vh;
+        padding-left: 3%;
+        font-family: sans-serif;
+        text-align: center;
+    }
+
+    .conjunto{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        height: 90%;
+        gap: 2%;
+    
+    }
+
+    .card{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        background-color: var(--cor-3);
+        height: 45vh;
+        width: 25%;
+        border-radius: 5%;
+        box-shadow: 5px 5px 5px var(--cor-4);
+        transition: 0.5s;
+    }
+
+    img{
+        height: 100%;
+        width: 100%;
+        border-radius: 5%;
+    }
+
+    .inferior{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        height: 30%;
+    }
+
+    .nome{
+        font-family: sans-serif;
+        justify-content: center;
+        text-align: center;
+        color: var(--preto);
+        font-size: 100%;
+    }
+
+
+    .card:hover{
+        width: 32%;
+        background-color: var(--cor-4);
+        transition: 0.5s;
+    }
+}

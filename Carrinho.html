@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Carrinho.css">
+    <title>GameStore - Carrinho</title>
+</head>
+<body>
+    <header>
+        <div class="titulo">
+            <h1>GameStore</h1>
+        </div>
+        <nav>
+            <a href="Index.html" class="pagLink"><i class="bi bi-house-door"></i></a>
+            <a href="Catalogo.html" class="pagLink"><i class="bi bi-grid"></i></a>
+            <a href="Carrinho.html" class="pagLink"><i class="bi bi-cart3"></i></a>
+        </nav>
+    </header>
+    <main class="pagina">
+        <div class="carrinho" >
+            <ul class="lista" data-carrinho>
+                <div class="espera">
+                    <span>"Os jogos escolhidos vão aparecer aqui"</span>
+                </div>
+            </ul>
+        </div>
+        <form>
+            <div class="email">
+                <label for="email">E-mail:</label>
+                <input type="text" id="email" name="email" placeholder="email@exemplo.com">
+            </div>
+            <div class="senha">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Sua senha aqui">
+            </div>
+            <div class="check">
+                <input type="checkbox" id="aceito" name="aceito">
+                <label for="aceito">Tenho mais de 18 anos e tenho responsabilidade para comprar os produtos escolhidos.</label>
+            </div>
+            <input class="confirmar" type="submit" value="Confirmar Compra">
+        </form>
+    </main>
+    <footer>
+        <span>Feito por: Gabriel Hajime Mosca Ferreira - 1º D.S. - Grupo A</span>
+    </footer>
+    <script src="Carrinho.js">
+
+    </script>
+</body>
+</html>
